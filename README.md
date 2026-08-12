@@ -1,5 +1,3 @@
-Bilkul — aapko **Software Engineer** ke naam se position karna better rahega, kyunki aap development, automation testing aur deployment tino areas cover kar rahe ho. Ye README directly apne GitHub profile repository ke `README.md` mein paste kar sakte ho.
-
 # 👋 Hi, I'm a Software Engineer
 
 ### 💻 Software Engineer | Full-Stack Development | Automation Testing | CI/CD & Cloud
